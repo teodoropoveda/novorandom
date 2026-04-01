@@ -21,6 +21,8 @@ public class ClassificacaoCompeticao {
 			System.out.println("Você ganhou uma medalha de prata! Parabéns!");
 		} else if (distancia >= 150) {
 			System.out.println("Você ganhou uma medalha de ouro!! Parabéns!");
+		} else {
+			System.out.println("Você não recebeu uma medalha.");
 		}
 	}
 
